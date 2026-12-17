@@ -1,0 +1,4 @@
+US entries: 10560
+unique texts: 10560
+ui candidates (unique): 5950
+ui candidate chars: 252589

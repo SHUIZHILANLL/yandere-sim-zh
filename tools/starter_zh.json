@@ -1,0 +1,252 @@
+[
+ {
+  "offset": 100290,
+  "en": "Yes",
+  "zh": "是"
+ },
+ {
+  "offset": 100298,
+  "en": "No",
+  "zh": "否"
+ },
+ {
+  "offset": 8144,
+  "en": "Ok",
+  "zh": "好"
+ },
+ {
+  "offset": 107287,
+  "en": "Okay",
+  "zh": "好的"
+ },
+ {
+  "offset": 154658,
+  "en": "Cancel",
+  "zh": "取消"
+ },
+ {
+  "offset": 182118,
+  "en": "Quit",
+  "zh": "退出"
+ },
+ {
+  "offset": 51851,
+  "en": "Exit",
+  "zh": "退出"
+ },
+ {
+  "offset": 93296,
+  "en": "Continue",
+  "zh": "继续"
+ },
+ {
+  "offset": 470436,
+  "en": "Load",
+  "zh": "读取"
+ },
+ {
+  "offset": 470426,
+  "en": "Save",
+  "zh": "保存"
+ },
+ {
+  "offset": 690731,
+  "en": "Skip",
+  "zh": "跳过"
+ },
+ {
+  "offset": 12673,
+  "en": "Start",
+  "zh": "开始"
+ },
+ {
+  "offset": 10091,
+  "en": "Back",
+  "zh": "返回"
+ },
+ {
+  "offset": 10075,
+  "en": "Confirm",
+  "zh": "确认"
+ },
+ {
+  "offset": 9753,
+  "en": "Accept",
+  "zh": "接受"
+ },
+ {
+  "offset": 9767,
+  "en": "Choose",
+  "zh": "选择"
+ },
+ {
+  "offset": 11815,
+  "en": "Random",
+  "zh": "随机"
+ },
+ {
+  "offset": 11829,
+  "en": "Unknown",
+  "zh": "未知"
+ },
+ {
+  "offset": 19044,
+  "en": "Language",
+  "zh": "语言"
+ },
+ {
+  "offset": 19062,
+  "en": "English",
+  "zh": "英语"
+ },
+ {
+  "offset": 164177,
+  "en": "Music",
+  "zh": "音乐"
+ },
+ {
+  "offset": 20356,
+  "en": "Sound",
+  "zh": "音效"
+ },
+ {
+  "offset": 21326,
+  "en": "Pause",
+  "zh": "暂停"
+ },
+ {
+  "offset": 8392,
+  "en": "Play again",
+  "zh": "再玩一次"
+ },
+ {
+  "offset": 14761,
+  "en": "Mission",
+  "zh": "任务"
+ },
+ {
+  "offset": 14923,
+  "en": "Student",
+  "zh": "学生"
+ },
+ {
+  "offset": 14907,
+  "en": "Teacher",
+  "zh": "教师"
+ },
+ {
+  "offset": 14883,
+  "en": "Nurse",
+  "zh": "护士"
+ },
+ {
+  "offset": 14895,
+  "en": "Coach",
+  "zh": "教练"
+ },
+ {
+  "offset": 9917,
+  "en": "Nemesis",
+  "zh": "宿敌"
+ },
+ {
+  "offset": 9885,
+  "en": "Return",
+  "zh": "返回"
+ },
+ {
+  "offset": 9983,
+  "en": "Toggle",
+  "zh": "切换"
+ },
+ {
+  "offset": 9997,
+  "en": "Change",
+  "zh": "更改"
+ },
+ {
+  "offset": 182060,
+  "en": "Join",
+  "zh": "加入"
+ },
+ {
+  "offset": 435644,
+  "en": "Delete",
+  "zh": "删除"
+ },
+ {
+  "offset": 142927,
+  "en": "Edit",
+  "zh": "编辑"
+ },
+ {
+  "offset": 222017,
+  "en": "Open",
+  "zh": "打开"
+ },
+ {
+  "offset": 469614,
+  "en": "Reset",
+  "zh": "重置"
+ },
+ {
+  "offset": 115208,
+  "en": "Default",
+  "zh": "默认"
+ },
+ {
+  "offset": 63019,
+  "en": "Warning",
+  "zh": "警告"
+ },
+ {
+  "offset": 370189,
+  "en": "Play",
+  "zh": "开始游戏"
+ },
+ {
+  "offset": 679973,
+  "en": "New Game",
+  "zh": "新游戏"
+ },
+ {
+  "offset": 680215,
+  "en": "Challenges",
+  "zh": "挑战"
+ },
+ {
+  "offset": 49491,
+  "en": "Custom",
+  "zh": "自定义"
+ },
+ {
+  "offset": 379373,
+  "en": "Player",
+  "zh": "玩家"
+ },
+ {
+  "offset": 679991,
+  "en": "Load Game",
+  "zh": "读取存档"
+ },
+ {
+  "offset": 508466,
+  "en": "Send",
+  "zh": "发送"
+ },
+ {
+  "offset": 385167,
+  "en": "Name",
+  "zh": "名字"
+ },
+ {
+  "offset": 703102,
+  "en": "Hard",
+  "zh": "困难"
+ },
+ {
+  "offset": 405058,
+  "en": "Play as ",
+  "zh": "扮演"
+ }
+]

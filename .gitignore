@@ -1,0 +1,6 @@
+*.pyc
+__pycache__/
+*.log
+patch/BepInEx/LogOutput.log
+patch/BepInEx/untranslated_dump.txt
+patch/BepInEx/cache/
